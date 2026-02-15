@@ -1,24 +1,26 @@
 {
-  "$schema": "https://schema.tauri.app/config/2",
-  "productName": "spectral-studio",
-  "version": "0.1.0",
+  "$schema": "../gen/schemas/config-schema.json",
   "identifier": "com.spectral-studio.app",
+  "version": "0.1.0",
   "build": {
     "beforeDevCommand": "npm run dev",
-    "devUrl": "http://localhost:1420",
     "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1420",
     "frontendDist": "../dist"
   },
   "app": {
     "windows": [
       {
-        "title": "spectral-studio",
-        "width": 800,
-        "height": 600
+        "title": "Spectral Studio",
+        "width": 1200,
+        "height": 800
       }
     ],
     "security": {
-      "csp": null
+      "csp": null,
+      "capabilities": [
+        "default"
+      ]
     }
   },
   "bundle": {
